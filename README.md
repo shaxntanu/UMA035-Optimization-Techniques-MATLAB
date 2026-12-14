@@ -15,7 +15,7 @@ Repository for MATLAB codes from UMA035 Optimization Techniques Laboratory exper
 ## Experiments
 
 ### 1. Basic Feasible Solution (BFS)
-**File:** `BFS.m`
+**File:** `basicFeasibleSolution.m`
 
 Finds all basic feasible solutions for a linear programming problem using combinatorial approach. Checks feasibility conditions and identifies the optimal solution.
 
@@ -27,7 +27,7 @@ Finds all basic feasible solutions for a linear programming problem using combin
 ---
 
 ### 2. Linear Programming Problem Plotting
-**File:** `plotting_lpp.m`
+**File:** `plottingLpp.m`
 
 Graphical solution method for linear programming problems with two decision variables. Plots constraints, identifies corner points, and finds the optimal solution geometrically.
 
@@ -40,7 +40,7 @@ Graphical solution method for linear programming problems with two decision vari
 ---
 
 ### 3. Steepest Descent Method
-**File:** `steepest_descent.m`
+**File:** `steepestDescent.m`
 
 Implements the Steepest Descent Method for unconstrained optimization of multivariable functions. Uses gradient-based iterative approach with fixed step size.
 
@@ -62,7 +62,7 @@ Tolerance: 0.5
 ---
 
 ### 4. Least Cost Method
-**File:** `least_cost_method.m`
+**File:** `leastCostMethod.m`
 
 Finds an initial basic feasible solution (IBFS) for transportation problems using the Least Cost Method. Allocates shipments starting from the cell with minimum transportation cost.
 
@@ -93,7 +93,7 @@ Total Transportation Cost: 2252
 ---
 
 ### 5. Big M Method
-**File:** `big_m_method.m`
+**File:** `bigMMethod.m`
 
 Solves linear programming problems with equality and greater-than-or-equal-to constraints using the Big M Method (Simplex with artificial variables).
 
@@ -123,9 +123,9 @@ Each MATLAB file is self-contained and can be run independently:
 
 ```matlab
 % Run any experiment
-run('steepest_descent.m')
-run('least_cost_method.m')
-run('big_m_method.m')
+run('steepestDescent.m')
+run('leastCostMethod.m')
+run('bigMMethod.m')
 ```
 
 ## Requirements
@@ -150,13 +150,13 @@ All experiments have been numerically validated. See `validate_experiments.py` f
 
 ```
 .
-├── BFS.m                    # Basic Feasible Solution
-├── plotting_lpp.m           # LPP Graphical Solution
-├── steepest_descent.m       # Steepest Descent Method
-├── least_cost_method.m      # Transportation Problem - Least Cost
-├── big_m_method.m           # Simplex with Artificial Variables
+├── basicFeasibleSolution.m  # Basic Feasible Solution
+├── plottingLpp.m            # LPP Graphical Solution
+├── steepestDescent.m        # Steepest Descent Method
+├── leastCostMethod.m        # Transportation Problem - Least Cost
+├── bigMMethod.m             # Simplex with Artificial Variables
 ├── validate_experiments.py  # Numerical validation script
-└── README.md               # This file
+└── README.md                # This file
 ```
 
 ---
